@@ -150,32 +150,6 @@ EC2 • IAM • VPC • S3 • Route53 • CloudFront • Lambda • SNS • Clo
 
 ---
 
-# 📈 GitHub Statistics
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=sawantabhijeet555-ai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sawantabhijeet555-ai&layout=compact&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=sawantabhijeet555-ai&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-# 📊 Contribution Graph
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=sawantabhijeet555-ai&theme=tokyo-night&hide_border=true)
-
----
-
-# 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=sawantabhijeet555-ai&theme=tokyonight&no-frame=true&row=1&column=7)
-
----
-
 # 📚 Currently Learning
 
 ```text
